@@ -1,10 +1,10 @@
 {
-  "name": "swagger-mcp",
+  "name": "@iflow-mcp/vizioz-swagger-mcp",
   "version": "1.0.1",
   "description": "Fetch Swagger definition from a URL",
   "type": "module",
   "bin": {
-    "swagger-mcp": "./build/index.js"
+    "iflow-mcp-vizioz-swagger-mcp": "./build/index.js"
   },
   "scripts": {
     "build": "tsc && node -e \"require('fs').copyFileSync('.env', 'build/.env'); require('fs').chmodSync('build/index.js', '755')\"",
